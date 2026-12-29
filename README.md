@@ -45,34 +45,6 @@ Gallery/
 - Media Queries
 - SVG
 
-## Sass
-
-The current project does not use Sass. Styles are written directly in `style.css` and `media.css`, and there is no Sass configuration or build step.
-
-The existing CSS could be migrated to Sass using variables, mixins, and partial files. A possible structure would be:
-
-```text
-sass/
-├── abstracts/
-│   ├── _variables.scss
-│   └── _mixins.scss
-├── layout/
-│   └── _grid.scss
-├── components/
-│   └── _cards.scss
-└── main.scss
-```
-
-For example, `main.scss` could combine the partials with Sass module imports:
-
-```scss
-@use "abstracts/variables";
-@use "layout/grid";
-@use "components/cards";
-```
-
-The compiled output could then replace or supplement the existing CSS files.
-
 ## Getting Started
 
 This project requires no package installation or build process.
