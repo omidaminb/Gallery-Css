@@ -2,6 +2,8 @@
 
 A responsive news and magazine-style gallery website built with HTML and CSS. The project displays articles, featured images, category sections, and media content in a clean editorial layout.
 
+Live demo: https://gallery-self-iota.vercel.app/
+
 ## Features
 
 - Responsive navigation menu with dropdown items
